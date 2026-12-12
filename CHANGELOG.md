@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.7](https://github.com/jamestelfer/docker-credential-env/compare/v1.0.6...v1.0.7) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency go to v1.27.5 ([#33](https://github.com/jamestelfer/docker-credential-env/issues/33)) ([2fe610d](https://github.com/jamestelfer/docker-credential-env/commit/2fe610de2be03a126f9127f34cdde45fbf7ab0a5))
+* **deps:** update dependency goreleaser to v2.20.5 ([#34](https://github.com/jamestelfer/docker-credential-env/issues/34)) ([a8dca3c](https://github.com/jamestelfer/docker-credential-env/commit/a8dca3c89a7d34e7977b074a74601c8a2d386a26))
+* **deps:** update jamestelfer/.github digest to 7c3f7a3 ([#36](https://github.com/jamestelfer/docker-credential-env/issues/36)) ([742734c](https://github.com/jamestelfer/docker-credential-env/commit/742734c839720b00af940cfcdbcd0842e9041ab2))
+
 ## [1.0.6](https://github.com/jamestelfer/docker-credential-env/compare/v1.0.5...v1.0.6) (2026-12-03)
 
 
